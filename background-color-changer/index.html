@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Background Color Changer 🎨</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <h1 class="title">Background Color Changer 🎨</h1>
+        
+        <div class="color-display">
+            <div id="color-swatch" class="swatch" aria-hidden="true"></div>
+            <div class="color-info">
+                <span class="color-label">CODE HEX ACTUEL</span>
+                <h2 id="color-code" class="color-value">#F1F5F9</h2>
+            </div>
+        </div>
+
+        <button id="change-btn" class="btn btn-primary" aria-label="Changer la couleur de fond">
+            Change Color
+        </button>
+
+        <div class="controls">
+            <button id="copy-btn" class="btn btn-secondary" aria-label="Copier le code couleur">
+                📋 Copier
+            </button>
+            
+            <div class="auto-mode">
+                <label class="switch" aria-label="Activer le mode automatique">
+                    <input type="checkbox" id="auto-toggle">
+                    <span class="slider"></span>
+                </label>
+                <span class="auto-label">Mode Auto (2s)</span>
+            </div>
+        </div>
+
+        <!-- Historique des couleurs -->
+        <div class="history">
+            <p class="history-title">Historique</p>
+            <div id="history-colors" class="history-colors"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
